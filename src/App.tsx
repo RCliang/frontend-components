@@ -8,6 +8,7 @@ import { LibrariesIndex } from './pages/LibrariesIndex'
 import { LibraryPage } from './pages/LibraryPage'
 import { MotionIndex } from './pages/MotionIndex'
 import { NotFound } from './pages/NotFound'
+import { StylesIndex } from './pages/StylesIndex'
 import { TermPage } from './pages/TermPage'
 import { TermsIndex } from './pages/TermsIndex'
 
@@ -22,6 +23,7 @@ export function App() {
             <Route path="/terms" element={<TermsIndex />} />
             <Route path="/concepts" element={<ConceptsIndex />} />
             <Route path="/motion" element={<MotionIndex />} />
+            <Route path="/styles" element={<StylesIndex />} />
             <Route path="/terms/:termId" element={<TermPage />} />
             <Route path="/libraries" element={<LibrariesIndex />} />
             <Route path="/libraries/:libraryId" element={<LibraryPage />} />
